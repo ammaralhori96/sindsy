@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "sindtr-2024",
+    "sindsy": "sindsy-2024"
+  },
+  "targets": {},
+  "etags": {}
+}
